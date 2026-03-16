@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coach Wolf · Personal Trainer & Massage Therapist</title>
+  <!-- Font Awesome 6 (free) for subtle icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>
+        <span class="wolf-icon">🐺</span> 
+        Coach Wolf
+      </h1>
+      <div class="subhead">Personal Trainer & Massage Therapist</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <span class="emoji">⚡</span>
+        <span>If you are serious about losing fat, building strength, and improving endurance, you are in the right place.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="training">
+    <div class="container">
+      <h2>Training Options</h2>
+      <div class="options-grid">
+        <div class="option-card">
+          <span class="option-icon">🏠</span> Home
+        </div>
+        <div class="option-card">
+          <span class="option-icon">🏋️‍♂️</span> Gym <span style="font-weight:400;">(you provide)</span>
+        </div>
+        <div class="option-card">
+          <span class="option-icon">🌳</span> Outdoor Training
+        </div>
+      </div>
+      <div class="limited-slots">
+        <span class="alert-icon">🚨</span>
+        <span>Very Limited Coaching Slots Available – Serious clients only</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="inquiry">
+    <div class="container">
+      <h2>Start your transformation</h2>
+      <p>Fill the form below — Coach Wolf personally reviews every request.</p>
+      
+      <!-- FORM updated with Formspree action and method -->
+      <form
+        action="https://formspree.io/f/xyknnzqg"
+        method="POST"
+        id="inquiryForm"
+      >
+        <!-- 1️⃣ Name -->
+        <div class="form-group">
+          <label for="name">1️⃣ Name <span class="required-star">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+
+        <!-- 2️⃣ Nationality -->
+        <div class="form-group">
+          <label for="nationality">2️⃣ Nationality <span class="required-star">*</span></label>
+          <input type="text" id="nationality" name="nationality" placeholder="e.g., American, Spanish, Kenyan" required>
+        </div>
+
+        <!-- 3️⃣ Age -->
+        <div class="form-group">
+          <label for="age">3️⃣ Age <span class="required-star">*</span></label>
+          <input type="number" id="age" name="age" min="1" max="120" placeholder="Years" required>
+        </div>
+
+        <!-- 4️⃣ Body Weight -->
+        <div class="form-group">
+          <label for="weight">4️⃣ Body Weight <span class="required-star">*</span></label>
+          <input type="text" id="weight" name="weight" placeholder="e.g., 72 kg / 158 lbs" required>
+        </div>
+
+        <!-- 5️⃣ Injuries / medical (optional) -->
+        <div class="form-group">
+          <label for="injuries">5️⃣ Any injuries or medical conditions?</label>
+          <textarea id="injuries" name="injuries" rows="2" placeholder="List any injuries / conditions (or 'none')"></textarea>
+        </div>
+
+        <!-- 6️⃣ Fitness goal (checkboxes) -->
+        <fieldset class="goals-group">
+          <legend>6️⃣ Your fitness goal <span class="required-star">*</span> <span style="font-weight:400; font-size:0.95rem;">(select all that apply)</span></legend>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="goal" value="fat_loss"> Fat loss</label>
+            <label><input type="checkbox" name="goal" value="muscle_gain"> Muscle gain</label>
+            <label><input type="checkbox" name="goal" value="build_strength"> Build strength</label>
+            <label><input type="checkbox" name="goal" value="marathon_prep"> Marathon prep</label>
+            <label><input type="checkbox" name="goal" value="cardiovascular"> Cardiovascular training</label>
+            <label><input type="checkbox" name="goal" value="aerobics"> Aerobics</label>
+          </div>
+        </fieldset>
+
+        <!-- Formspree anti‑spam honeypot (hidden) -->
+        <input type="text" name="_gotcha" style="display:none !important">
+
+        <div class="form-submit">
+          <button type="submit" class="btn">Send inquiry <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></button>
+        </div>
+        <div id="formMessage" class="form-message"></div>
+        <p style="text-align: center; margin-top: 20px; color: #4b6374;"><i class="fa-regular fa-clock"></i> Coach Wolf replies within 24h – limited slots, serious inquiries only.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Coach Wolf – Personal Training & Massage Therapy. All rights reserved. 🐺</p>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
